@@ -1,0 +1,44 @@
+ticker,rank,direction,post_earnings,score,last,trigger,stop,t1,t2,rr_t1,rr_t2,put_wall,call_wall,next_earnings
+SPY,60,WATCH,False,1.0,728.7,Hold above $728.70 (last close),721.95,750.0,756.1,3.15,4.06,725.0,750.0,
+QQQ,36,WATCH,False,-0.5,669.19,Hold below $669.19 (last close),683.17,660.0,650.0,0.66,1.37,660.0,670.0,
+IWM,39,WATCH,False,1.0,265.58,Hold above $265.58 (last close),258.89,270.0,275.0,0.66,1.41,260.0,270.0,
+ANET,49,WATCH,False,1.0,226.3,Hold above $226.30 (last close),217.3,247.88,253.28,2.4,3.0,220.0,230.0,2027-02-09
+LLY,0,WATCH,False,0.0,1321.72,"Hold above $1,321.72 (last close)",1282.18,1400.0,1440.0,1.98,2.99,1320.0,1400.0,2027-02-03
+NVDA,50,SHORT,False,-2.0,134.93,Hold below $134.93 (last close),141.92,130.0,125.0,0.71,1.42,130.0,140.0,2027-02-24
+MU,47,WATCH,True,-1.5,773.91,Break & hold below $764.38 (reaction-day low),814.97,654.19,624.26,2.18,2.77,750.0,800.0,2027-03-24
+GOOGL,34,WATCH,False,-0.5,289.92,Hold below $289.92 (last close),297.55,280.0,260.0,1.3,3.92,280.0,300.0,2027-02-03
+AMD,56,LONG,False,2.0,475.64,Hold above $475.64 (last close),441.72,500.0,550.0,0.72,2.19,450.0,500.0,2027-02-02
+AAPL,55,WATCH,False,-1.0,341.54,Hold below $341.54 (last close),351.75,327.56,324.06,1.37,1.71,340.0,350.0,2027-01-28
+AVGO,44,WATCH,False,-0.5,388.94,Hold below $388.94 (last close),404.65,351.73,342.43,2.37,2.96,380.0,400.0,2027-03-03
+MSFT,40,WATCH,False,0.0,458.91,Hold above $458.91 (last close),446.29,500.0,510.0,3.26,4.05,450.0,500.0,2027-01-27
+TSLA,58,SHORT,False,-2.0,392.16,Hold below $392.16 (last close),404.52,355.96,346.91,2.93,3.66,390.0,400.0,2027-01-27
+NBIS,25,WATCH,False,0.0,93.03,Hold above $93.03 (last close),82.7,100.0,105.0,0.67,1.16,85.0,100.0,2027-02-11
+PLTR,38,WATCH,False,1.0,205.75,Hold above $205.75 (last close),172.3,210.0,220.0,0.13,0.43,205.0,210.0,2027-02-01
+SMH,45,WATCH,False,-1.0,443.85,Hold below $443.85 (last close),465.42,400.0,380.0,2.03,2.96,400.0,460.0,
+SNDK,50,WATCH,False,-1.5,86.34,Hold below $86.34 (last close),99.33,68.63,64.2,1.36,1.7,85.0,87.5,2027-02-10
+LITE,28,WATCH,False,0.0,632.87,Hold above $632.87 (last close),609.08,720.24,742.09,3.67,4.59,620.0,650.0,2027-02-02
+SPCX,46,SHORT,False,-2.0,150.35,Hold below $150.35 (last close),156.66,137.1,133.79,2.1,2.63,150.0,155.0,2027-02-09
+INTC,49,WATCH,False,1.0,56.87,Hold above $56.87 (last close),54.13,60.0,65.0,1.14,2.96,55.0,60.0,2027-01-28
+CRWV,36,WATCH,False,-1.0,52.27,Hold below $52.27 (last close),58.44,50.0,45.0,0.37,1.18,50.0,60.0,2027-02-25
+SOFI,36,WATCH,False,-1.0,12.98,Hold below $12.98 (last close),13.58,12.0,11.5,1.65,2.48,12.0,13.0,2027-01-29
+IBIT,38,SHORT,False,-2.0,26.59,Hold below $26.59 (last close),29.06,25.0,23.0,0.64,1.46,25.0,30.0,
+SLV,50,SHORT,False,-2.0,37.42,Hold below $37.42 (last close),40.36,35.0,30.0,0.82,2.52,35.0,40.0,
+GLD,40,SHORT,False,-2.0,329.68,Hold below $329.68 (last close),351.71,320.0,310.0,0.44,0.89,320.0,350.0,
+DRAM,48,WATCH,False,-1.5,40.25,Hold below $40.25 (last close),44.66,35.14,33.86,1.16,1.45,40.0,48.0,
+XLF,43,WATCH,False,0.5,55.25,Hold above $55.25 (last close),54.78,56.0,58.0,1.6,5.86,55.0,56.0,
+XLV,22,WATCH,False,1.0,178.54,Hold above $178.54 (last close),174.3,180.0,185.0,0.34,1.52,175.0,180.0,
+KRE,40,WATCH,False,-1.5,60.61,Hold below $60.61 (last close),62.35,57.78,57.08,1.62,2.03,60.0,62.0,
+META,25,WATCH,False,0.0,732.04,Hold above $732.04 (last close),693.6,750.0,800.0,0.47,1.77,700.0,750.0,2027-01-27
+AMZN,47,WATCH,False,1.5,272.83,Hold above $272.83 (last close),268.32,286.29,289.65,2.98,3.73,270.0,275.0,2027-02-04
+NFLX,54,SHORT,False,-2.0,63.2,Hold below $63.20 (last close),64.44,60.0,52.0,2.58,9.03,60.0,65.0,2027-01-21
+ORCL,55,WATCH,True,0.5,118.06,Hold above $118.06 (last close),113.4,130.88,134.08,2.75,3.44,115.0,120.0,2027-03-11
+CRM,27,WATCH,False,-0.5,154.69,Hold below $154.69 (last close),166.93,150.0,135.0,0.38,1.61,150.0,165.0,2027-02-24
+CCL,23,WATCH,True,1.0,30.54,Break & hold above $31.77 (reaction-day high),29.86,32.0,35.0,0.12,1.69,30.0,32.0,2027-03-29
+DRI,30,WATCH,True,1.0,243.49,Break & hold above $250.53 (reaction-day high),239.62,250.0,260.0,-0.05,0.87,230.0,250.0,2027-03-25
+NKE,42,SHORT,True,-2.0,32.62,Break & hold below $31.71 (reaction-day low),33.56,30.34,29.76,0.74,1.05,32.5,35.0,2027-03-30
+CTAS,16,LONG,True,2.5,224.3,Break & hold above $226.29 (reaction-day high),218.67,230.0,240.0,0.49,1.8,220.0,230.0,2027-03-24
+GIS,67,SHORT,True,-3.5,30.32,Break & hold below $29.93 (reaction-day low),31.05,28.39,27.5,1.38,2.18,30.0,32.5,2027-03-24
+FDS,40,SHORT,True,-2.5,306.11,Break & hold below $292.64 (reaction-day low),328.93,280.0,260.0,0.35,0.9,280.0,330.0,2027-03-30
+ACN,31,WATCH,True,-1.0,223.75,Break & hold below $210.63 (reaction-day low),252.97,210.0,195.0,0.01,0.37,210.0,250.0,2027-03-18
+LEN,31,WATCH,True,-1.5,62.76,Hold below $62.76 (last close),69.07,60.0,55.0,0.44,1.23,60.0,71.0,2027-03-11
+JBL,40,LONG,True,2.0,298.54,Hold above $298.54 (last close),276.42,327.17,334.33,1.29,1.62,280.0,300.0,2027-03-17
